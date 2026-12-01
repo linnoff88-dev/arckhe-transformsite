@@ -13,7 +13,7 @@ from urllib.robotparser import RobotFileParser
 
 import httpx
 
-UA = "arckhe-transformsite/0.1 (+https://github.com/linnoff88-dev/transformsite)"
+UA = "arckhe-transformsite/0.1 (+https://github.com/linnoff88-dev/arckhe-transformsite)"
 SKIP_EXT = re.compile(r"\.(png|jpe?g|gif|webp|svg|ico|mp4|mp3|wav|zip|gz|css|js|woff2?|ttf|json|xml)(\?|$)", re.I)
 
 

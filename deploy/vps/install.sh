@@ -21,7 +21,7 @@ done
 command -v docker >/dev/null || curl -fsSL https://get.docker.com | sh
 apt-get update -qq && apt-get install -y -qq git python3-venv >/dev/null
 
-[ -d "$DIR" ] || git clone --depth 1 https://github.com/linnoff88-dev/transformsite.git "$DIR"
+[ -d "$DIR" ] || git clone --depth 1 https://github.com/linnoff88-dev/arckhe-transformsite.git "$DIR"
 cd "$DIR/deploy/vps"
 
 # projeto do bot (configuraçêo + serviços) usando o próprio CLI dentro de um venv

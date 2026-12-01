@@ -29,7 +29,7 @@ gera senhas aleatórias no `.env`, sobe os containers, baixa os modelos e roda o
 ## Manual
 
 ```bash
-git clone https://github.com/linnoff88-dev/transformsite /opt/transformsite && cd /opt/arckhe-transformsite/deploy/vps
+git clone https://github.com/linnoff88-dev/arckhe-transformsite /opt/transformsite && cd /opt/arckhe-transformsite/deploy/vps
 cp .env.example .env && nano .env                 # domínio, tokens, modelo
 pipx install /opt/transformsite && transformsite init projeto --org "..." --url https://... --contact ...
 docker compose --profile whatsapp up -d --build   # sem WhatsApp: docker compose up -d --build

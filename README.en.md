@@ -1,6 +1,6 @@
 # transformsite
 
-[![transformsite — your site becomes chat](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![transformsite — your site becomes chat](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-transformsite/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -11,7 +11,7 @@ The agent **answers citing the source** (or says "I don't know" and hands over t
 
 ## 📖 User guide
 
-Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-/guia/en/** · 🗺️ [Roadmap](ROADMAP.md) (in Portuguese)
+Full guide (landing + step by step): **https://linnoff88-dev.github.io/arckhe-transformsite/guia/en/** · 🗺️ [Roadmap](ROADMAP.md) (in Portuguese)
 
 > Inspiration: **America.gov** (2026) brought the content of ~29 thousand US government sites into a single
 > conversational entry point — first questions with sources, then transactions. transformsite is the open,
@@ -37,7 +37,7 @@ legacy forms ──convert──► services/*.yaml ──► slot machine ─�
 ## Quick install (5 minutes)
 
 ```bash
-pipx install git+https://github.com/linnoff88-dev/transformsite      # or: pip install .
+pipx install git+https://github.com/linnoff88-dev/arckhe-transformsite      # or: pip install .
 ollama pull qwen3.6:35b-a3b && ollama pull bge-m3                # any instruct model works (e.g. qwen2.5:7b)
 
 transformsite init meubot --org "Minha Empresa" --url https://www.minhaempresa.com.br --contact atendimento@minhaempresa.com.br
