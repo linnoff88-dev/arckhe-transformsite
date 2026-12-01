@@ -83,7 +83,7 @@ def ics(uid: str, start: datetime, minutes: int, title: str, org: str) -> bytes:
     end = start + timedelta(minutes=minutes)
     f = "%Y%m%dT%H%M%S"
     return (
-        "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//transformsite//PT\r\nMETHOD:REQUEST\r\nBEGIN:VEVENT\r\n"
+        "BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//arckhe-transformsite//PT\r\nMETHOD:REQUEST\r\nBEGIN:VEVENT\r\n"
         f"UID:{uid}@transformsite\r\nDTSTAMP:{datetime.now(timezone.utc):{f}}Z\r\nDTSTART:{start:{f}}\r\nDTEND:{end:{f}}\r\n"
         f"SUMMARY:{title}\r\nORGANIZER:{org}\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n"
     ).encode()

@@ -111,7 +111,7 @@ Human handoff: `handoff.targets` (`panel`, `email:...`, `telegram:<chat_id>`). I
 ## Deploy on a VPS
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/linnoff88-dev/transformsite/main/deploy/vps/install.sh | sudo bash -s -- \
+curl -fsSL https://raw.githubusercontent.com/linnoff88-dev/arckhe-transformsite/main/deploy/vps/install.sh | sudo bash -s -- \
   --domain bot.suaempresa.com.br --site https://www.suaempresa.com.br --org "Sua Empresa" --contact atendimento@suaempresa.com.br --whatsapp
 ```
 

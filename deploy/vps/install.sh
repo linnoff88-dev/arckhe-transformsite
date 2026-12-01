@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Instalaçêo numa VPS Ubuntu/Debian limpa (rodar como root ou com sudo).
-#   curl -fsSL https://raw.githubusercontent.com/linnoff88-dev/transformsite/main/deploy/vps/install.sh | bash -s -- \
+#   curl -fsSL https://raw.githubusercontent.com/linnoff88-dev/arckhe-transformsite/main/deploy/vps/install.sh | bash -s -- \
 #        --domain bot.suaempresa.com.br --site https://www.suaempresa.com.br --org "Sua Empresa" --contact atendimento@suaempresa.com.br
 set -euo pipefail
 
