@@ -1,6 +1,6 @@
 # Piloto ARCKHÉ AI — resultados (2026-10-02)
 
-Projeto real do framework aplicado ao site [ARCKHÉ AI](https://www.ARCKHÉ AI).
+Projeto real do framework aplicado ao site [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
 LLM local: Ollama `qwen3.6:35b-a3b` (chat) + `bge-m3` (embeddings), numa GPU NVIDIA GB10.
 
 ## F0 — Inventário

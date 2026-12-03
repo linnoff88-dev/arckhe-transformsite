@@ -121,7 +121,7 @@ Levanta con Docker Compose: **app + Ollama + Evolution API (WhatsApp) + Caddy (H
 ## Piloto: ARCKHÉ AI
 
 La carpeta [`pilot/`](pilot/) es el proyecto real usado para validar el framework con el sitio
-[ARCKHÉ AI](https://www.ARCKHÉ AI): 386 páginas → 1.512 fragmentos; con 73 preguntas de prueba y LLM local,
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/): 386 páginas → 1.512 fragmentos; con 73 preguntas de prueba y LLM local,
 **92,6%** de respuestas con fuente válida, **100%** de "no sé" fuera de alcance, **100%** de inyección
 bloqueada, p95 de 2,6 s; **13/13** guiones de conversación. Detalles en [`pilot/RESULTADOS.md`](pilot/RESULTADOS.md) (en portugués).
 
@@ -132,4 +132,4 @@ uv venv && uv pip install -e '.[dev]'
 pytest -q                       # sin red, LLM falso determinista
 ```
 
-Licencia MIT · hecho por [ARCKHÉ](https://www.ARCKHÉ AI) — contenido abierto y gratuito.
+Licencia MIT · hecho por [ARCKHÉ](https://linnoff88-dev.github.io/arckhe-ai/) — contenido abierto y gratuito.

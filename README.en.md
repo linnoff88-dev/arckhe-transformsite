@@ -121,7 +121,7 @@ Comes up with Docker Compose: **app + Ollama + Evolution API (WhatsApp) + Caddy 
 ## Pilot: ARCKHÉ AI
 
 The [`pilot/`](pilot/) folder is the real project used to validate the framework with the site
-[ARCKHÉ AI](https://www.ARCKHÉ AI): 386 pages → 1,512 chunks; with 73 test questions and a local LLM,
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/): 386 pages → 1,512 chunks; with 73 test questions and a local LLM,
 **92.6%** of answers with a valid source, **100%** "I don't know" out of scope, **100%** injection
 blocked, p95 of 2.6 s; **13/13** conversation scripts. Details in [`pilot/RESULTADOS.md`](pilot/RESULTADOS.md) (in Portuguese).
 
@@ -132,4 +132,4 @@ uv venv && uv pip install -e '.[dev]'
 pytest -q                       # no network, deterministic fake LLM
 ```
 
-MIT License · made by [ARCKHÉ](https://www.ARCKHÉ AI) — open and free content.
+MIT License · made by [ARCKHÉ](https://linnoff88-dev.github.io/arckhe-ai/) — open and free content.
