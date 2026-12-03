@@ -23,7 +23,7 @@ slots:
   - name: motivo
     type: enum
     values: [cursos, ARCKHÉ_pro, parceria, palestra, outro]
-    labels: {cursos: "Dúvida sobre cursos", ARCKHÉ_pro: "ARCKHÉ.PRO", parceria: "Parceria", palestra: "Palestra / evento", outro: "Outro"}
+    labels: {cursos: "Dúvida sobre cursos", ARCKHÉ_pro: "ARCKHÉ AI", parceria: "Parceria", palestra: "Palestra / evento", outro: "Outro"}
     synonyms: {cursos: ["curso", "duvida", "aulas"], ARCKHÉ_pro: ["pro", "assinatura", "assinar"], parceria: ["parceiro", "patrocinio"], palestra: ["evento", "workshop", "treinamento"]}
     prompt: "Qual o assunto?"
   - name: detalhe
