@@ -38,8 +38,8 @@
 </div>
 <div class="card">
   <div class="row">
-    <form class="inline" method="post" action="/admin/kb/reingerir"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="pri" {{ 'disabled' if ing.running }}>Re-ingerir</button></form>
-    {% if ing.running %}<span class="tag pending">em andamento desde {{ ing.started|dt }}</span> <a href="/admin/kb">atualizar</a>
+    <form class="inline" method="post" action="//reingerir"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="pri" {{ 'disabled' if ing.running }}>Re-ingerir</button></form>
+    {% if ing.running %}<span class="tag pending">em andamento desde {{ ing.started|dt }}</span> <a href="/">atualizar</a>
     {% elif ing.error %}<span class="bad">falhou: {{ ing.error }}</span>
     {% elif ing.result %}<span class="ok">concluída {{ ing.ended|dt }}: {{ ing.result.get('pages_seen') }} páginas lidas, {{ ing.result.get('pages_changed') }} alteradas</span>
     {% else %}<span class="mute">Fontes: {{ sources|join(', ') or 'nenhuma configurada em kb.urls/sitemaps/files' }}</span>{% endif %}

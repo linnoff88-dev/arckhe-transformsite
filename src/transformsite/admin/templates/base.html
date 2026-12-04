@@ -53,12 +53,12 @@ pre{background:#0b0d11;border:1px solid var(--line);border-radius:6px;padding:10
   <b>transformsite</b><span class="mute">{{ org }}</span>
   {% if tab is defined %}
   <nav>
-    <a href="/admin/conversas" class="{{ 'on' if tab == 'conversas' }}">Conversas</a>
-    <a href="/admin/fila" class="{{ 'on' if tab == 'fila' }}">Fila</a>
-    <a href="/admin/servicos" class="{{ 'on' if tab == 'servicos' }}">Serviços</a>
-    <a href="/admin/kb" class="{{ 'on' if tab == 'kb' }}">Base de conhecimento</a>
-    <a href="/admin/metricas" class="{{ 'on' if tab == 'metricas' }}">Métricas</a>
-    {% if not no_token %}<a href="/admin/logout">Sair</a>{% endif %}
+    <a href="/" class="{{ 'on' if tab == 'conversas' }}">Conversas</a>
+    <a href="/" class="{{ 'on' if tab == 'fila' }}">Fila</a>
+    <a href="/" class="{{ 'on' if tab == 'servicos' }}">Serviços</a>
+    <a href="/" class="{{ 'on' if tab == 'kb' }}">Base de conhecimento</a>
+    <a href="/" class="{{ 'on' if tab == 'metricas' }}">Métricas</a>
+    {% if not no_token %}<a href="/">Sair</a>{% endif %}
   </nav>
   {% endif %}
 </header>

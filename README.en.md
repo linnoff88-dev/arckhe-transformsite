@@ -1,6 +1,6 @@
 # transformsite
 
-[![transformsite — your site becomes chat](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-transformsite/guia/en/)
+[![transformsite — your site becomes chat](https://linnoff88-dev.github.io/arckhe-transformsite/guia/)](https://linnoff88-dev.github.io/arckhe-transformsite/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
