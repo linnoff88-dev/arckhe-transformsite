@@ -121,7 +121,7 @@ Sobe com Docker Compose: **app + Ollama + Evolution API (WhatsApp) + Caddy (HTTP
 ## Piloto: ARCKHÉ AI
 
 A pasta [`pilot/`](pilot/) é o projeto real usado para validar o framework com o site
-[https://linnoff88-dev.github.io/arckhe-transformsite](https://linnoff88-dev.github.io/arckhe-transformsite/): 386 páginas → 1.512 trechos; com 73 perguntas de teste e LLM local,
+[https://linnoff88-dev.github.io/arckhe-transformsite/](https://linnoff88-dev.github.io/arckhe-transformsite/): 386 páginas → 1.512 trechos; com 73 perguntas de teste e LLM local,
 **92,6%** de respostas com fonte válida, **100%** de "não sei" fora do escopo, **100%** de injeção
 bloqueada, p95 de 2,6 s; **13/13** roteiros de conversa. Detalhes em [`pilot/RESULTADOS.md`](pilot/RESULTADOS.md).
 
